@@ -1,0 +1,16 @@
+pandas  
+seaborn
+matplotlib.pyplot
+scipy.stats(norm)
+numpy
+random(randint)
+sklearn.model_selection(StratifiedKFold, RandomizedSearchCV, GridSearchCV)
+sklearn.metrics(accuracy_score, classification_report, confusion_matrix, precision_recall_curve, mean_squared_error, f1_score, confusion_matrix)
+sklearn.metrics(roc_auc_score, average_precision_score)
+sklearn.preprocessing(StandardScaler)
+sklearn.feature_selection(f_classif, SelectKBest)
+sklearn.svm(SVC)
+sklearn.linear_model(LogisticRegression)
+sklearn.naive_bayes(GaussianNB)
+sklearn.model_selection(RandomizedSearchCV, GridSearchCV)
+sklearn.ensemble(RandomForestClassifier, GradientBoostingClassifier, ExtraTreesClassifier)
